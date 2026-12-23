@@ -10,7 +10,7 @@ This project provides basic student management functionality.
 
 \## Features
 
-\- Student registration
+\- Student online registration
 
-\- Student information management
+\- Student profile management
 
