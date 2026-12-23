@@ -1,18 +1,15 @@
-\# Student Management System
+# Student Management System
 
 
 
-\## Overview
+## Overview
 
 This project provides basic student management functionality.
 
 
 
-\## Features
+## Features
 
-\- Student registration
-
-\- Student search
-
-\- Student information management
-
+- Student online registration
+- Student search
+- Student profile management
