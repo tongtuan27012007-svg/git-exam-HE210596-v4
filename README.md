@@ -12,5 +12,7 @@ This project provides basic student management functionality.
 
 \- Student registration
 
+\- Student search
+
 \- Student information management
 
